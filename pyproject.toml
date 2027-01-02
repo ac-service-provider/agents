@@ -6,6 +6,7 @@ dependencies = [
     "gradio>=6.34.0",
     "ipykernel>=7.4.0",
     "openai>=3.77.0",
+    "pypdf>=7.4.2",
     "python-dotenv>=1.2.5",
     "requests>=2.34.2",
 ]
